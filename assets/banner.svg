@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280" role="img" aria-label="Awesome IT Event Management &amp; Correlation Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#glowLeft)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#glowRight)"/>
+
+  <!-- Subtle Background Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.22">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="200" y1="0" x2="200" y2="280"/>
+    <line x1="400" y1="0" x2="400" y2="280"/>
+    <line x1="600" y1="0" x2="600" y2="280"/>
+    <line x1="800" y1="0" x2="800" y2="280"/>
+    <line x1="1000" y1="0" x2="1000" y2="280"/>
+  </g>
+
+  <!-- Dynamic Animated Signal Flow & Correlation Nodes (Background Layer) -->
+  <g opacity="0.35">
+    <path d="M 40 230 Q 220 190 360 220 T 680 205 T 980 225 T 1160 195" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 55 Q 260 85 440 50 T 820 65 T 1140 45" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="56" dur="5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Pulsing Event Nodes -->
+    <circle cx="120" cy="70" r="4" fill="#38bdf8">
+      <animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="210" r="4" fill="#c084fc">
+      <animate attributeName="r" values="3;7;3" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="60" r="3.5" fill="#818cf8">
+      <animate attributeName="r" values="2.5;5.5;2.5" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <g transform="translate(600, 118)" text-anchor="middle">
+    <text x="0" y="0" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome IT Event Management &amp; Correlation
+    </text>
+    <rect x="-180" y="18" width="360" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="0" y="54" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1" letter-spacing="0.4">
+      AIOps Event Correlation  •  Alert Deduplication  •  Root-Cause Analysis  •  Incident Orchestration
+    </text>
+  </g>
+</svg>
