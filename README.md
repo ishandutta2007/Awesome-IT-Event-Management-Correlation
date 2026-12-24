@@ -56,7 +56,7 @@ The global AIOps & IT Event Management market is valued at approximately **$18.9
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars, descending)*
+*(Sorted by GitHub_Stars, descending)*
 
 - **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   MIT-licensed self-hosted monitoring and alerting tool supporting HTTP(s), TCP, Ping, DNS, and Docker health checks with multi-channel notifications (Slack, Discord, PagerDuty, webhooks).
@@ -125,3 +125,12 @@ If you find this curated list helpful:
 - 🍴 **Fork** and open a PR to add or update tools
 - 📢 **Share** it with your SRE, DevOps, and NOC teams
 - ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-Event-Management-Correlation&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-Event-Management-Correlation_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-Event-Management-Correlation_growth.svg">
+  </picture>
+</a>
